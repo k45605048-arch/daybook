@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/k45605048-arch/daybook/raw/windows-installer/Daybook-Setup-1.4.0.exe",
-  "sha256": "477309a997380042edaad7ea58fe284d895809518990f2d43477259cc5cbe8f8",
-  "size": 83540698,
-  "notes": "Минималистичный фон с античной колоннадой и плавная карусель дней и недель"
+  "version": "1.4.1",
+  "url": "https://github.com/k45605048-arch/daybook/raw/windows-installer/Daybook-Setup-1.4.1.exe",
+  "sha256": "9adaf98fedc9e6c0700cbe35312ec258b896b535b6ab21a86d80903f3fed91e4",
+  "size": 83490572,
+  "notes": "Новый фон: колонны по краям и греческий меандр"
 }
